@@ -1,20 +1,16 @@
-# XiaoCha 8-in-1 — Per-Protocol Traffic Limit (Menu 14)
+# XiaoCha 8-in-1 — Multi-Protocol Proxy + Per-Protocol Traffic Limit
 
-XiaoCha (`xc`) Multi-Protocol Proxy Server အတွက် Protocol တစ်ခုချင်းစီအလိုက် GB ပမာဏ ကန့်သတ်နိုင်သည့် **Menu 14) Traffic Limit (Per-Protocol GB)** ထည့်သွင်းပေးသော Add-on Script ဖြစ်ပါသည်။
+Mihomo (Clash.Meta) Core အခြေခံ Multi-Protocol Proxy Server (8-in-1) ဖြစ်ပြီး Protocol တစ်ခုချင်းစီအလိုက် **GB ပမာဏ ကန့်သတ်နိုင်သည့်စနစ် (Menu 14)** တစ်ပါတည်း ပါဝင်ပါသည်။
 
 ## 🚀 One-Click Install
 
-### အဆင့် (၁) — မူရင်း XiaoCha 8-in-1 မသွင်းရသေးပါက အရင်သွင်းပါ
+VPS Terminal (root) တွင် အောက်ပါ Command ကို Copy ယူပြီး Paste ချ၍ Run လိုက်ပါ-
+
 ```bash
 curl -fsSL https://githubusercontent.com -o xiaocha.sh && chmod +x xiaocha.sh && bash xiaocha.sh install
 ```
 
-### အဆင့် (၂) — Menu 14 (Per-Protocol GB Limit) ထည့်သွင်းပါ
-```bash
-bash <(curl -fsSL https://githubusercontent.com)
-```
-
-## 📖 အသုံးပြုပုံ
-1. Install ပြီးပါက Terminal တွင် **`xc`** ဟု ရိုက်ထည့်ပါ။
-2. **`14) Traffic Limit (Per-Protocol GB)`** ကို ရွေးချယ်ပြီး Protocol တစ်ခုချင်းစီအလိုက် GB ကန့်သတ်နိုင်ပါသည် (`0` = Unlimited)။
-3. သတ်မှတ် GB ပြည့်သွားပါက ထို Protocol တစ်ခုတည်း၏ Port ကို အလိုအလျောက် ပိတ်ပေးပါမည်။
+## 📖 အသုံးပြုပုံ (Management Menu)
+Install ပြီးပါက Terminal တွင် အချိန်မရွေး **`xc`** ဟု ရိုက်ထည့်ပြီး Menu ဖွင့်နိုင်ပါသည်-
+- **`1 - 13`**: မူရင်း XiaoCha 8-in-1 လုပ်ဆောင်ချက်များ (View Nodes, Change Ports, Argo Tunnel, BBR, Protocol Management စသည်)
+- **`14) Traffic Limit (Per-Protocol GB)`**: VLESS, Shadowsocks, Hysteria2 စသည့် Protocol တစ်ခုချင်းစီကို စိတ်ကြိုက် GB ကန့်သတ်ခြင်း (`0` = Unlimited)၊ Usage ကြည့်ရှုခြင်းနှင့် `0 GB` ပြန်ချခြင်း (Reset)။
